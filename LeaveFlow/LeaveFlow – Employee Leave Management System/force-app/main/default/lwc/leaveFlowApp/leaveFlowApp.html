@@ -1,0 +1,21 @@
+<template>
+
+    <div class="app-container">
+
+        <div class="form-container">
+
+            <c-leave-form
+            record-id={selectedRecordId}
+            onrefresh={handleRefresh}
+            oncancel={handleCancel}>
+            </c-leave-form>
+
+            <c-leave-list 
+            onedit={handleEdit}
+            ></c-leave-list>
+
+        </div>
+
+    </div>
+
+</template>

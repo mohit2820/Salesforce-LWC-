@@ -1,0 +1,19 @@
+<template>
+
+    <lightning-card title="Leave Requests">
+
+        <div class="slds-p-around_medium">
+
+            <lightning-datatable
+                key-field="Id"
+                data={leaves}
+                columns={columns}
+                hide-checkbox-column
+                onrowaction={handleRowAction}>
+            </lightning-datatable>
+
+        </div>
+
+    </lightning-card>
+
+</template>
