@@ -1,0 +1,33 @@
+.header {
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+.header h1 {
+
+    font-size: 40px;
+
+    color: #ff4d6d;
+
+    font-weight: bold;
+}
+
+.header p {
+
+    color: gray;
+
+    font-size: 18px;
+}
+
+.error-message {
+
+    color: red;
+
+    text-align: center;
+
+    margin-top: 20px;
+
+    font-size: 18px;
+}

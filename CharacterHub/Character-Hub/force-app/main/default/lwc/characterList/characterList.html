@@ -1,0 +1,14 @@
+<template>
+
+    <div class="character-container">
+
+        <template for:each={characters} for:item="character">
+            <c-character-card 
+            key={character.mal_id}
+            character={character}
+            ondetails={handleDetails}>
+            </c-character-card>
+        </template>
+    </div>
+    
+</template>

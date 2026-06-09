@@ -1,0 +1,64 @@
+<template>
+
+    <lightning-card>
+
+        <div class="header">
+
+            <h1>AnimeDex</h1>
+
+            <p>
+                Discover Anime Characters
+            </p>
+
+        </div>
+
+        <!-- SEARCH -->
+
+        <c-character-search
+            onsearch={handleSearch}>
+        </c-character-search>
+
+        <!-- SPINNER -->
+
+        <template if:true={isLoading}>
+
+            <lightning-spinner
+                alternative-text="Loading"
+                size="large">
+            </lightning-spinner>
+
+        </template>
+
+        <!-- ERROR -->
+
+        <template if:true={errorMessage}>
+
+            <div class="error-message">
+
+                {errorMessage}
+
+            </div>
+
+        </template>
+
+        <!-- CHARACTER LIST -->
+
+        <c-character-list
+            characters={characters}
+            ondetails={handleDetails}>
+        </c-character-list>
+
+        <!-- MODAL -->
+
+        <template if:true={showModal}>
+
+            <c-character-modal
+                character={selectedCharacter}
+                onclose={closeModal}>
+            </c-character-modal>
+
+        </template>
+
+    </lightning-card>
+
+</template>

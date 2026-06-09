@@ -1,0 +1,26 @@
+<template>
+
+    <div class="character-card">
+
+        <img
+            src={character.images.jpg.image_url}
+            alt={character.name}
+            class="character-image"/>
+
+        <h2>{character.name}</h2>
+
+        <p>
+            ❤️ Favorites:
+            {character.favorites}
+        </p>
+
+        <lightning-button
+            label="View Details"
+            variant="brand-outline"
+            data-id={character.mal_id}
+            onclick={handleDetails}>
+        </lightning-button>
+
+    </div>
+
+</template>
